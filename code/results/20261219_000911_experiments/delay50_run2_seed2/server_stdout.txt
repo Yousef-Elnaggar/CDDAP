@@ -1,0 +1,62 @@
+[server] listening on 127.0.0.1:9999 (UDP)
+[server] waiting for 4 READY clients...
+[server] client 2 registered from ('127.0.0.1', 46625)
+[server] client 3 registered from ('127.0.0.1', 49176)
+[server] client 1 registered from ('127.0.0.1', 33345)
+[server] client 4 registered from ('127.0.0.1', 49908)
+[server] client 2 READY (offset -149.971 ms)
+[server] client 3 READY (offset 90.011 ms)
+[server] client 1 READY (offset -0.022 ms)
+[server] client 4 READY (offset -399.984 ms)
+[server] starting 50 commands for clients [1, 2, 3, 4]
+[server] cmd   1 lead= 969ms exec=4 miss=0 noreply=0 divergence=0.002 ms
+[server] cmd   2 lead= 963ms exec=4 miss=0 noreply=0 divergence=0.002 ms
+[server] cmd   3 lead= 340ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd   4 lead= 359ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd   5 lead= 885ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd   6 lead= 815ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd   7 lead= 769ms exec=4 miss=0 noreply=0 divergence=0.321 ms
+[server] cmd   8 lead= 516ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd   9 lead= 724ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  10 lead= 725ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  11 lead= 707ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  12 lead= 411ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  13 lead= 601ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  14 lead= 575ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  15 lead= 806ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  16 lead= 996ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  17 lead= 965ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  18 lead= 681ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  19 lead= 611ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  20 lead= 488ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  21 lead= 325ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  22 lead= 319ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  23 lead= 625ms exec=4 miss=0 noreply=0 divergence=0.034 ms
+[server] cmd  24 lead= 523ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  25 lead= 566ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  26 lead= 924ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  27 lead= 668ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  28 lead= 692ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  29 lead= 465ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  30 lead= 317ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  31 lead= 528ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  32 lead= 396ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  33 lead= 657ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  34 lead= 999ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  35 lead= 772ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  36 lead= 427ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  37 lead= 926ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  38 lead= 858ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  39 lead= 814ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  40 lead= 935ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  41 lead= 834ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  42 lead= 853ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  43 lead= 548ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  44 lead= 987ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  45 lead= 973ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  46 lead= 413ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  47 lead= 828ms exec=4 miss=0 noreply=0 divergence=0.000 ms
+[server] cmd  48 lead= 801ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  49 lead= 623ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] cmd  50 lead= 671ms exec=4 miss=0 noreply=0 divergence=0.001 ms
+[server] done: commands=50 divergence median=0.001 max=0.321 ms missed=0 no_reply=0 late_injected=0 exec_retx=0
