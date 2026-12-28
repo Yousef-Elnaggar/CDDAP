@@ -1,0 +1,4 @@
+[client 3] INIT OK (session=2)
+[client 3] READY=True offset=90.005 ms
+[client 3] SHUTDOWN received
+[client 3] done: executed=50 deadline_miss=0 dup=0 offset=90.023 ms (expected 90.0)
