@@ -1,0 +1,23 @@
+{
+  "executed": 50,
+  "deadline_miss_count": 0,
+  "unsynced_miss": 0,
+  "duplicate_exec": 0,
+  "sync_samples": 53,
+  "sync_lost": 0,
+  "retransmissions": 0,
+  "confirm_unacked": 0,
+  "client_id": 2,
+  "ok": true,
+  "skew_ms": 150.0,
+  "expected_offset_ms": -150.0,
+  "calculated_clock_offset_ms": -149.984,
+  "offset_error_ms": 0.015999999999991132,
+  "offset_min_ms": -149.9920625,
+  "offset_max_ms": -149.96725,
+  "rtt_mean_ms": 0.33475,
+  "rtt_variance_ms2": 0.015204187499999997,
+  "rtt_stdev_ms": 0.12330526144491968,
+  "piggyback_corrections": 0,
+  "last_interval_hint_ms": 975
+}
