@@ -1,0 +1,30 @@
+tc qdisc add dev lo root netem delay 50ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 50ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 50ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 50ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 50ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 40ms 20ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 40ms 20ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 40ms 20ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 40ms 20ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem delay 40ms 20ms
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem loss 5% 10%
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem loss 5% 10%
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem loss 5% 10%
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem loss 5% 10%
+tc qdisc del dev lo root
+tc qdisc add dev lo root netem loss 5% 10%
+tc qdisc del dev lo root
