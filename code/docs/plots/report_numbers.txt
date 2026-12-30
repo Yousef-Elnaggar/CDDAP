@@ -1,0 +1,35 @@
+scenario: divergence median / p95 / max, |error| median / p95 / max (ms)
+baseline   0.012 0.037 0.465   0.017 0.030 0.444  (250 commands, 1000 executions)
+delay50    0.029 0.061 0.621   0.011 0.039 0.604  (250 commands, 1000 executions)
+jitter     5.382 11.030 13.882   1.892 5.684 8.415  (250 commands, 1000 executions)
+burstloss  0.011 0.028 0.428   0.016 0.029 0.398  (250 commands, 978 executions)
+
+execute on arrival (replay): divergence median / p95 / max (ms)
+baseline   0.238 0.347 0.583
+delay50    0.078 0.148 0.732
+jitter     25.229 35.790 39.836
+burstloss  0.238 53.753 56.487
+
+estimators on the jitter samples (replay): divergence median / p95 / max, |error| p95
+Newest sample only       16.74 27.89 36.17   16.01
+Mean of last 16          4.38 7.75 10.47   4.33
+Lowest RTT of last 16    8.50 15.84 18.72   8.60
+CDDAP: best 8 of 16      5.38 10.94 13.88   5.68
+
+model (simulated): J, divergence median / p95 (ms)
+ 0  0.00 0.00
+ 5  1.43 2.62
+10  2.87 5.24
+15  4.30 7.85
+20  5.73 10.47
+25  7.17 13.09
+30  8.60 15.71
+35  10.03 18.33
+40  11.47 20.95
+
+per client: RTT stdev over the run (ms), median sync interval after the first 16 samples (ms)
+jitter  stdev 14.64 to 17.80, interval 228 to 262
+other   stdev 0.09 to 0.41, interval 938 to 982
+
+bursty loss: sent 6371, received 6280, measured loss 1.43 %
+EXECUTE_AT retransmissions 32 = 17 recovered + 15 duplicates ignored; late dropped 22
