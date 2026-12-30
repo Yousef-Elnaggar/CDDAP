@@ -1,0 +1,15 @@
+{
+  "rx": 621,
+  "tx": 647,
+  "bad": 0,
+  "dup_data": 0,
+  "dup_confirm": 1,
+  "exec_retx": 6,
+  "late_injected": 4,
+  "commands": 50,
+  "divergence_ms_min": 0.0,
+  "divergence_ms_median": 0.001,
+  "divergence_ms_max": 0.065,
+  "missed_total": 4,
+  "no_reply_total": 0
+}
