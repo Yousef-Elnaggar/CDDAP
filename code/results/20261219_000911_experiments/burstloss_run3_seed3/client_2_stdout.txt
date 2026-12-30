@@ -1,0 +1,5 @@
+[client 2] INIT OK (session=4)
+[client 2] READY=True offset=-149.994 ms
+[client 2] DEADLINE MISS cmd 43: arrived 20.99 ms after target - dropped
+[client 2] SHUTDOWN received
+[client 2] done: executed=49 deadline_miss=1 dup=1 offset=-149.979 ms (expected -150.0)
