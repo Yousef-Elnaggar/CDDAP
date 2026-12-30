@@ -1,0 +1,21 @@
+scenario,run,seed,netem,result,commands,complete_commands,divergence_median_ms,divergence_max_ms,reported_divergence_median_ms,max_abs_error_ms,mean_error_ms,deadline_miss_count,late_injected,late_dropped,duplicate_exec,offset_error_max_ms,rtt_variance_ms2_mean,exec_retransmissions,no_reply,rundir
+baseline,1,1,none,PASS,50,50,0.014,0.032,0.001,0.322,-0.013,0,0,0,0,0.031,0.045,0,0,baseline_run1_seed1
+baseline,2,2,none,PASS,50,50,0.015,0.080,0.001,0.057,-0.013,0,0,0,0,0.025,0.033,0,0,baseline_run2_seed2
+baseline,3,3,none,PASS,50,50,0.010,0.323,0.001,0.303,-0.013,0,0,0,0,0.022,0.052,0,0,baseline_run3_seed3
+baseline,4,4,none,PASS,50,50,0.013,0.043,0.001,0.046,-0.017,0,0,0,0,0.034,0.064,0,0,baseline_run4_seed4
+baseline,5,5,none,PASS,50,50,0.011,0.465,0.001,0.444,-0.012,0,0,0,0,0.024,0.032,0,0,baseline_run5_seed5
+delay50,1,1,delay 50ms,PASS,50,50,0.033,0.158,0.001,0.125,-0.007,0,0,0,0,0.042,0.008,0,0,delay50_run1_seed1
+delay50,2,2,delay 50ms,PASS,50,50,0.025,0.364,0.001,0.325,-0.010,0,0,0,0,0.020,0.009,0,0,delay50_run2_seed2
+delay50,3,3,delay 50ms,PASS,50,50,0.036,0.063,0.001,0.058,-0.010,0,0,0,0,0.025,0.030,0,0,delay50_run3_seed3
+delay50,4,4,delay 50ms,PASS,50,50,0.029,0.066,0.001,0.050,-0.004,0,0,0,0,0.016,0.026,0,0,delay50_run4_seed4
+delay50,5,5,delay 50ms,PASS,50,50,0.017,0.621,0.001,0.604,-0.006,0,0,0,0,0.010,0.027,0,0,delay50_run5_seed5
+jitter,1,1,delay 40ms 20ms,PASS,50,50,6.043,13.672,0.001,8.415,-0.251,0,0,0,0,6.111,181.300,0,0,jitter_run1_seed1
+jitter,2,2,delay 40ms 20ms,PASS,50,50,5.375,12.029,0.001,7.431,0.026,0,0,0,0,3.428,243.789,0,0,jitter_run2_seed2
+jitter,3,3,delay 40ms 20ms,PASS,50,50,5.262,11.602,0.001,8.264,0.644,0,0,0,0,3.355,316.771,0,0,jitter_run3_seed3
+jitter,4,4,delay 40ms 20ms,PASS,50,50,4.954,9.084,0.001,6.384,-0.413,0,0,0,0,3.512,274.558,0,0,jitter_run4_seed4
+jitter,5,5,delay 40ms 20ms,PASS,50,50,5.955,13.882,0.001,7.999,-0.119,0,0,0,0,5.602,241.836,0,0,jitter_run5_seed5
+burstloss,1,1,loss 5% 10%,PASS,50,42,0.015,0.428,0.001,0.398,-0.014,8,8,8,0,0.031,0.102,6,0,burstloss_run1_seed1
+burstloss,2,2,loss 5% 10%,PASS,50,45,0.013,0.091,0.001,0.072,-0.017,5,5,5,0,0.027,0.013,7,0,burstloss_run2_seed2
+burstloss,3,3,loss 5% 10%,PASS,50,46,0.010,0.069,0.001,0.055,-0.011,4,4,4,0,0.027,0.029,6,0,burstloss_run3_seed3
+burstloss,4,4,loss 5% 10%,PASS,50,47,0.011,0.028,0.001,0.033,-0.015,3,3,3,0,0.020,0.054,5,0,burstloss_run4_seed4
+burstloss,5,5,loss 5% 10%,PASS,50,48,0.009,0.026,0.001,0.038,-0.018,2,2,2,0,0.024,0.031,8,0,burstloss_run5_seed5
